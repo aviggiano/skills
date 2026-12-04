@@ -1,0 +1,3 @@
+interface:
+  display_name: "Spec-Driven Parallel Engineering"
+  short_description: "Create dependency-aware issues and coordinate verified parallel development."
